@@ -1,4 +1,4 @@
-# Esha Cup 3D
+# Esha Cup 
 
 A 3D cricket batting game that runs in the browser. You chase a target in a night match under floodlights: **3 overs, 3 wickets, one target**. The bowler mixes swing, yorkers, short balls and bouncers. Read the length, pick the right shot, and time the swing.
 
