@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="128" viewBox="0 0 640 128">
+  <rect width="640" height="128" fill="#0b3d91"/>
+  <path d="M0 128 L640 20 L640 128Z" fill="#0a3380"/>
+  <path d="M70 12 L112 30 L112 70 Q112 102 70 118 Q28 102 28 70 L28 30Z" fill="#ffd23f" stroke="#fff" stroke-width="4"/>
+  <path d="M78 26 L52 72 L70 72 L60 106 L92 54 L74 54 L84 26Z" fill="#0b3d91"/>
+  <text x="380" y="86" text-anchor="middle" font-family="Arial Black, Impact, Helvetica, sans-serif" font-weight="900" font-size="66" font-style="italic" fill="#ffffff" letter-spacing="4">STRIKERS</text>
+  <rect x="180" y="98" width="400" height="6" fill="#ffd23f"/>
+</svg>

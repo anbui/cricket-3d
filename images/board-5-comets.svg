@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="128" viewBox="0 0 640 128">
+  <defs><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#7b2ff7" stop-opacity="0"/><stop offset="1" stop-color="#f7f2ff"/></linearGradient></defs>
+  <rect width="640" height="128" fill="#3b0f6e"/>
+  <path d="M8 98 L96 50 L104 66Z" fill="url(#t)"/>
+  <path d="M20 112 L88 74 L96 86Z" fill="url(#t)" opacity=".6"/>
+  <circle cx="108" cy="62" r="22" fill="#f7f2ff"/><circle cx="108" cy="62" r="13" fill="#ff5ab4"/>
+  <text x="380" y="86" text-anchor="middle" font-family="Arial Black, Impact, Helvetica, sans-serif" font-weight="900" font-size="66" font-style="italic" fill="#ffffff" letter-spacing="6">COMETS</text>
+  <rect x="200" y="98" width="360" height="6" fill="#ff5ab4"/>
+</svg>

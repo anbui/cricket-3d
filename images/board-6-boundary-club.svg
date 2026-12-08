@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="128" viewBox="0 0 640 128">
+  <rect width="640" height="128" fill="#f4f7f6"/>
+  <circle cx="84" cy="64" r="42" fill="none" stroke="#0f1b2b" stroke-width="8" stroke-dasharray="14 6"/>
+  <text x="84" y="80" text-anchor="middle" font-family="Arial Black, Impact, Helvetica, sans-serif" font-weight="900" font-size="44" fill="#ff3d2e">4</text>
+  <text x="380" y="70" text-anchor="middle" font-family="Arial Black, Impact, Helvetica, sans-serif" font-weight="900" font-size="50" font-style="italic" fill="#0f1b2b" letter-spacing="3">BOUNDARY</text>
+  <text x="380" y="110" text-anchor="middle" font-family="Arial Black, Impact, Helvetica, sans-serif" font-weight="900" font-size="30" fill="#ff3d2e" letter-spacing="20">CLUB</text>
+</svg>

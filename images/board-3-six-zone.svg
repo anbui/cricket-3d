@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="128" viewBox="0 0 640 128">
+  <rect width="640" height="128" fill="#1fb5a8"/>
+  <g fill="#18a094"><path d="M0 0h80l-60 128H0z"/><path d="M560 0h80v128H500z"/></g>
+  <path d="M108 14 L150 38 L150 90 L108 114 L66 90 L66 38Z" fill="#062a27"/>
+  <text x="108" y="94" text-anchor="middle" font-family="Arial Black, Impact, Helvetica, sans-serif" font-weight="900" font-size="78" fill="#ffd23f">6</text>
+  <text x="380" y="88" text-anchor="middle" font-family="Arial Black, Impact, Helvetica, sans-serif" font-weight="900" font-size="70" font-style="italic" fill="#062a27" letter-spacing="2">SIX ZONE</text>
+</svg>
